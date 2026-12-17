@@ -1,6 +1,6 @@
 [ADFS Adblock List]
 ! Title: regex.txt
-! Last Modified: 2026-12-16 18:01:19
+! Last Modified: 2026-12-17 10:56:22
 ! Rule Homepage: https://github.com/superbigsteam/adguardhomeguiz
 ! Repository template Homepage: https://github.com/fordes123/ad-filters-subscriber
 ! 👇This Part Merge from: AdGuard 移动广告过滤器 (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_11_Mobile/filter.txt)
@@ -132,16 +132,23 @@
 Banner468x60
 ! 👇This Part Merge from: AdBlocker Ultimate  (https://filters.adavoid.org/ultimate-ad-filter.txt )
 ||fapnado.*.php|
-! 👇This Part Merge from: halflife-list (https://raw.githubusercontent.com/sbwml/halflife-list/master/ad-pc.txt )
-||get-me-wow.
-! 👇This Part Merge from: AdGuard 恼人广告过滤器 (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_14_Annoyances/filter.txt )
-||widgets.*.webengage.com^
 ! 👇This Part Merge from: AdBlocker Ultimate  (https://filters.adavoid.org/ultimate-ad-filter.txt )
 rgmechanicsgames.com*VPN.exe
 ||ads*.dfiles.eu^
 ||ads*.depositfiles.com^
 ||ads*.depositfiles.org^
 ||ads*.dfiles.ru^
+! 👇This Part Merge from: AdBlocker Ultimate  (https://filters.adavoid.org/ultimate-ad-filter.txt )
+||s*.skencituer.com^
+||hostingcloud.*.wasm^
+! 👇This Part Merge from: CJX's Annoyance List (https://filters.adtidy.org/extension/ublock/filters/220.txt )
+||acookie.*.gif?
+! 👇This Part Merge from: AdBlocker Ultimate  (https://filters.adavoid.org/ultimate-ad-filter.txt )
+||158.247.208.
+||23.109.82.
+||142.91.159.
+|167.206.10.148^
+||23.109.87.
 ! 👇This Part Merge from: AdGuard 防跟踪保护过滤器 (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt)
 ||clickhouse-collector.*.prod.plat.agency^
 ||ecommerce-events*.adscale.com^
@@ -173,23 +180,14 @@ rgmechanicsgames.com*VPN.exe
 ||track.tiara.
 ||analytics*.clickdimensions.com^
 ||logws*.ati-host.net^
-! 👇This Part Merge from: CJX's Annoyance List (https://filters.adtidy.org/extension/ublock/filters/220.txt )
-||acookie.*.gif?
-! 👇This Part Merge from: AdGuard 恼人广告过滤器 (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_14_Annoyances/filter.txt )
-||chat*-ce.chatdealer.jp^
-! 👇This Part Merge from: 自用白名单规则 (https://raw.githubusercontent.com/superbigsteam/adguardhomeguiz/main/rule/zhiyongguiz.txt)
-||pglstatp-toutiao.com^ ​‌​‍‍‍‍‌‍‌​​​‌‍
-||polaris*-normal-hl.zijieapi.com^$important
-! 👇This Part Merge from: halflife-list (https://raw.githubusercontent.com/sbwml/halflife-list/master/ad-pc.txt )
-||158.247.208.
-||23.109.82.
-||142.91.159.
+! 👇This Part Merge from: AdBlocker Ultimate  (https://filters.adavoid.org/ultimate-ad-filter.txt )
+||util-*.simply-hentai.com^
 ||cas.*.criteo.com^
 ||allsportsflix.
-|167.206.10.148^
-||23.109.87.
 ! 👇This Part Merge from: AdGuard 防跟踪保护过滤器 (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt)
 ||tccd.douglas.
+! 👇This Part Merge from: AdGuard 恼人广告过滤器 (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_14_Annoyances/filter.txt )
+||widgets.*.webengage.com^
 ! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
 @@||f*.market.mi-img.com^$important
 @@|tnc3-aliec2.snssdk.com^
@@ -209,6 +207,7 @@ b站视频加载
 @@||pic*.zhimg.com^$important
 @@|api*-normal.fqnovel.com^
 @@|img.samsungapps.com^
+l*.bytescm.com^
 consumerapp*.image.myqcloud.com^
 @@|log5-applog-lf.fqnovel.com^
 @@||profile*.se.360.cn^
@@ -222,201 +221,12 @@ advertisers.js|
 @@||tongji.*kuwo.cn^
 @@|reading.snssdk.com^
 @@|img.ssl.msdk.qq.com^
-! 👇This Part Merge from: halflife-list (https://raw.githubusercontent.com/sbwml/halflife-list/master/ad-pc.txt )
-||util-*.simply-hentai.com^
-! 👇This Part Merge from: AdGuard 基础过滤器 (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_2_Base/filter.txt)
-||ads*.opensubtitles.org^
-@@||cdn*.porn300.com^
-! 👇This Part Merge from: Perflyst and Dandelion Sprout's Smart-TV Blocklist (https://adguardteam.github.io/HostlistsRegistry/assets/filter_7.txt)
-||fkp.samsungcloudsolution.
-||api.*.hismarttv.com^
-||oempprd.samsungcloudsolution.
-||fls-*.amazon.com^
-||hbbtv.*.de^
-! 👇This Part Merge from: anti-AD的DNS过滤版 (https://anti-ad.net/easylist.txt)
-||da.hornbach.*^
-||admob.*^
-||ping.*.sogou.com^
-||dm-*.toutiao.com^
-||adsmogo*.*^
-||adsystem*.*^
-||analysis*.*^
-||ssc.southpark*^
-||adservice*.*^
-||bj*.9669.cn^
-||ad-*.net^
-||log.*.hunantv.com^
-||admaster*.*^
-||xn--wxtr9fwyxk9c.*^
-||p*-ad-sign.byteimg.com^
-||webads.*^
-||admarvel*.*^
-||omniture*.*^
-||vente-unique.*^
-||assoc-amazon.*^
-||omgmta*.*^
-||tuiguang.*^
-||tr.*.espmp-*fr.net^
-||gostats.*^
-||adserver.*^
-||gg*.miguvideo.com^
-||dsp*.youdao.com^
-||web-stat.*^
-||imglnk*.com^
-||adsage*.*^
-||adsensor*.*^
-||guanggao*.*^
-||adsh*.*^
-||minero-proxy-*.sh^
-||qchannel*.cn^
-||vs*.gzcu.u3.ucweb.com^
-||engage.3m*^
-||adm*.autoimg.cn^
-||ads*-normal-hl.zijieapi.com^
-||xn--xhq9mt12cf5v.*^
-||tracker*.qcloud.com^
-||ad-*.com^
-||ads*-adnow.com^
-||adwords*.*^
-! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
-||24smi.*^
-l*.bytescm.com^
-||2cnjuh34j*.com^
-piao.js|
-oHead6205.appendChild( oScript6205);
-||09_19.supfree.net^
 getAds|
-||1024wanzhai.
-! 👇This Part Merge from: AdBlocker Ultimate  (https://filters.adavoid.org/ultimate-ad-filter.txt )
-||s*.skencituer.com^
-||hostingcloud.*.wasm^
-! 👇This Part Merge from: halflife-list (https://raw.githubusercontent.com/sbwml/halflife-list/master/ad-pc.txt )
-||bc.geocities.
-||collector-*.luigisbox.com^
-||mcdp-*.outbrain.com^
-||stats2.*.fdnames.com^
-||adservice.google.
-||tracker.twenga.
-||fb_servpub-a.akamaihd.net^
-%2Fopen.aspx%3F
-||aff*.kolektiva.net^
-||geotargetly-api-*.com^
-%2Frw%2Fbeacon_
-||log-*.previewnetworks.com^
-%2Fevent.gif%3F
-! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
-||ads*-normal-hl.amemv.com^
-||ads*-normal-lf.zijieapi.com^
-||ad*.bilgin.pro^
-||ads*-normal-lf.zijieapi.com.dhcp^
-||ads*-normal-lq.amemv.com^
-||ac*.pingguolv.com^
-||ads*kugou.com^
-||ading.
-||ad-*file.myqcloud.com^
-||adcolony.
-||adcounter*.uptolike.ru^
-||ads-
-||admicro*.vcmedia.vn^
-||admulti.
-||ad.
-||ablen*.tk^
-||ad*.molitv.cn^
-||ad-
-||ads.
-||ad*.ettoday.net^
-||ad*.tmgrup.com.tr^
-||ads*-normal-lf.amemv.com^
-||ads*-normal.amemv.com^
-||ads-dmp-collect.*.karrotmarket.com^
-||ads*.zijieapi.com^
-||ad-*.wikawika.xyz^
-||ads.*.kugou.com^
-||access*.tpns.tencent.com^
-||ads*-normal.zijieapi.com^
-||adexpo.tencentmusic.com adclick.tencentmusic.com^
-||ads*-normal-lq.zijieapi.com.queniuiq.com^
-||adapi.
-||ads*-normal-lq.zijieapi.com.w.cdngslb.com^
-||access.pangolin-sdk-toutiao-*.com^
-! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
-||adsfileretry.
-||adx.
-||adx-
-||adserver*.euroweeklynews.com^
-||adsfs.
-||adv.
-||adv-
-||alishop*.ru^
-||adsdk.
-||adsmind.
-||an.yandex.
-||adsfile.
-||adsmis.
-||adserver.
-||adsfilebssdlbig.*.kugou.com^
-||adshare.
-||ana*.inews24.com^
-||adsrvmedia*.*^
-||adstats.
-||adserver1.
-||adsmind.gdtimg.com||
-||adsense.
-||advert.
-||advert-
-||allyes.
-||advertising.
-||adxapi.
-||adsence.
-||adservice.
-||adx-*anythinktech.com^
-||aeros*.tk^
-||advertise.
-! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
-||appsflyer*.*^
-||analytics.streamfab.
-||auth-*.hismarttv.com^
-||appjiagu.
-||api-access.pangolin-sdk-toutiao*.com^
-||api-access.pangolin-sdk-toutiao-*.com^
-||ap*.jj20.com^
-||analytics-*-nfl.yinzcam.com^
-||analytics*.carambo.la^
-||api*.amplitude.com^
-||app-analytics-*.snapchat.com^
-||ap*.pl520.com^
-||analyzer*.fc2.com^
-||applovin*.*^
-||analytics.*.sky.com^
-||analytics-rollout-*.amazonaws.com^
-||api-*.hismarttv.com^
-||appanalysis*.banggood.com^
-||asd8900.oss-*.aliyuncs.com^
-! 👇This Part Merge from: halflife-list (https://raw.githubusercontent.com/sbwml/halflife-list/master/ad-pc.txt )
-||stw.extreme-down.
-||stat.*.v-56.com^
-||matt.mercadolibre.
-||stats-*.p2pnow.ru^
-||ubt.tracking.shopee.
-||ubta.tracking.shopee.
-||stats*.credit-cooperatif.coop^
-||ub.galaxus.
-||faro-collector-*.grafana-ops.net^
-||hn-ping*.hashnode.com^
-||sst.carwow.
-||servo-report.dvdfab.
-||stats.zone-telechargement.
-||analytics-api.dvdfab.
-||stats.zone-annuaire.
-||df.infra.sz.shopee.
-||mr.allegro.
-||sta.zone-telechargement.
-||sta.wawacity.
-||pixel.archive.
-||aviasales.*-analytics.
-||analytics.ticketmaster.
-||faro-collector-prod-*.grafana.net^
-||df.infra.shopee.
+! 👇This Part Merge from: 自用白名单规则 (https://raw.githubusercontent.com/superbigsteam/adguardhomeguiz/main/rule/zhiyongguiz.txt)
+||pglstatp-toutiao.com^ ​‌​‍‍‍‍‌‍‌​​​‌‍
+||polaris*-normal-hl.zijieapi.com^$important
+! 👇This Part Merge from: AdGuard 防跟踪保护过滤器 (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt)
+||at_w_atexxpressdata-c3a3188a23.exxpress.at^
 ! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
 ||38.33.15.*.gif
 ||67.21.92.*.gif
@@ -441,7 +251,197 @@ getAds|
 ||122.225.103.*.htm
 ||107.167.22.*.gif
 ! 👇This Part Merge from: halflife-list (https://raw.githubusercontent.com/sbwml/halflife-list/master/ad-pc.txt )
+||get-me-wow.
+! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
+||24smi.*^
+||2cnjuh34j*.com^
+piao.js|
+oHead6205.appendChild( oScript6205);
+||09_19.supfree.net^
+||1024wanzhai.
+! 👇This Part Merge from: AdGuard 防跟踪保护过滤器 (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt)
+||thegreatesthits.
+! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
+||adx.
+||adx-
+||adsfs.
+||adsdk.
+||adsmind.
+||adsfile.
+||ads*-normal-lf.zijieapi.com^
+||adshare.
+||adservice.google.
+||adsrvmedia*.*^
+||adstats.
+||ads*-normal-lq.amemv.com^
+||advert.
+||advert-
+||ads*kugou.com^
+||adcolony.
+||advertising.
+||adservice.
+||aff*.kolektiva.net^
+||ad-*.wikawika.xyz^
+||adexpo.tencentmusic.com adclick.tencentmusic.com^
+||ads*-normal-lq.zijieapi.com.queniuiq.com^
+||adapi.
+||ads*-normal-hl.amemv.com^
+||adsfileretry.
+||adv.
+||adv-
+||adsmis.
+||adserver.
+||adsfilebssdlbig.*.kugou.com^
+||ads*-normal-lf.zijieapi.com.dhcp^
+||adserver1.
+||adsmind.gdtimg.com||
+||adsense.
+||ading.
+||ads-
+||admulti.
+||ad.
+||ablen*.tk^
+||ad*.molitv.cn^
+||ad-
+||ads.
+||ads*-normal-lf.amemv.com^
+||adxapi.
+||ads*-normal.amemv.com^
+||adsence.
+||adx-*anythinktech.com^
+||aeros*.tk^
+||ads*-normal.zijieapi.com^
+||advertise.
+||ads*-normal-lq.zijieapi.com.w.cdngslb.com^
+! 👇This Part Merge from: AdGuard 恼人广告过滤器 (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_14_Annoyances/filter.txt )
+||chat*-ce.chatdealer.jp^
+! 👇This Part Merge from: Perflyst and Dandelion Sprout's Smart-TV Blocklist (https://adguardteam.github.io/HostlistsRegistry/assets/filter_7.txt)
+||fkp.samsungcloudsolution.
+||api.*.hismarttv.com^
+||oempprd.samsungcloudsolution.
+||fls-*.amazon.com^
+||hbbtv.*.de^
+! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
+||allyes.
+||appsflyer*.*^
+||analytics.streamfab.
+||alishop*.ru^
+||appjiagu.
+||an.yandex.
+||api-access.pangolin-sdk-toutiao*.com^
+||api-access.pangolin-sdk-toutiao-*.com^
+||ana*.inews24.com^
+||ap*.jj20.com^
+||analytics-*-nfl.yinzcam.com^
+||analytics-api.dvdfab.
+||analytics*.carambo.la^
+||api*.amplitude.com^
+||app-analytics-*.snapchat.com^
+||ap*.pl520.com^
+||analyzer*.fc2.com^
+||applovin*.*^
+||analytics.*.sky.com^
+||analytics-rollout-*.amazonaws.com^
+||api-*.hismarttv.com^
+||appanalysis*.banggood.com^
+! 👇This Part Merge from: anti-AD的DNS过滤版 (https://anti-ad.net/easylist.txt)
+||da.hornbach.*^
+||ping.*.sogou.com^
+||dm-*.toutiao.com^
+||adsmogo*.*^
+||adsystem*.*^
+||analysis*.*^
+||ssc.southpark*^
+||adservice*.*^
+||bj*.9669.cn^
+||log.*.hunantv.com^
+||xn--wxtr9fwyxk9c.*^
+||p*-ad-sign.byteimg.com^
+||webads.*^
+||omniture*.*^
+||vente-unique.*^
+||assoc-amazon.*^
+||omgmta*.*^
+||tuiguang.*^
+||tr.*.espmp-*fr.net^
+||gostats.*^
+||gg*.miguvideo.com^
+||dsp*.youdao.com^
+||web-stat.*^
+||imglnk*.com^
+||guanggao*.*^
+||adsh*.*^
+||minero-proxy-*.sh^
+||qchannel*.cn^
+||vs*.gzcu.u3.ucweb.com^
+||engage.3m*^
+||xn--xhq9mt12cf5v.*^
+||tracker*.qcloud.com^
+||adwords*.*^
+! 👇This Part Merge from: halflife-list (https://raw.githubusercontent.com/sbwml/halflife-list/master/ad-pc.txt )
+||bc.geocities.
+%2Fopen.aspx%3F
+||collector-*.luigisbox.com^
+||geotargetly-api-*.com^
+%2Frw%2Fbeacon_
+||log-*.previewnetworks.com^
+||mcdp-*.outbrain.com^
+%2Fevent.gif%3F
+||tracker.twenga.
+! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
+||auth-*.hismarttv.com^
+||asd8900.oss-*.aliyuncs.com^
+! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
+||bms*.adjarabet.com^
+||basvformu*.xyz^
+||bd*-ys.km.com^
+||bar*.shinobi.jp^
+||batchlogging*-eu.truecaller.com^
+||bigdata.
+||block.s*block.com^
+||bondzgi*.
+||banner*.kinogo.by^
+||beacons*.gvt3.com^
+||bi-eventtracker-*.amazonaws.com^
+||batchlogging*-noneu.truecaller.com^
+! 👇This Part Merge from: AdGuard 基础过滤器 (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_2_Base/filter.txt)
+||ads*.opensubtitles.org^
+@@||cdn*.porn300.com^
+! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
+||cdn*.swaxis.com^
+||brucelead*.com^
+||c*hit.zerkalo.io^
+||bs*.9669.cn^
+||button.blogs.yandex.
+||ce-global-track-*.amazonaws.com^
+||c.*.qq.com^
+! 👇This Part Merge from: halflife-list (https://raw.githubusercontent.com/sbwml/halflife-list/master/ad-pc.txt )
+||stw.extreme-down.
+||matt.mercadolibre.
+||stats*.credit-cooperatif.coop^
+||ub.galaxus.
+||hn-ping*.hashnode.com^
+||servo-report.dvdfab.
+||fb_servpub-a.akamaihd.net^
+||sta.zone-telechargement.
+||analytics.ticketmaster.
+||faro-collector-prod-*.grafana.net^
+||stat.*.v-56.com^
+||stats-*.p2pnow.ru^
+||ubt.tracking.shopee.
+||ubta.tracking.shopee.
+||faro-collector-*.grafana-ops.net^
+||sst.carwow.
+||stats2.*.fdnames.com^
+||stats.zone-telechargement.
+||stats.zone-annuaire.
+||df.infra.sz.shopee.
+||mr.allegro.
 ||onetrust.
+||sta.wawacity.
+||pixel.archive.
+||aviasales.*-analytics.
+||df.infra.shopee.
 ! 👇This Part Merge from: I don’t care about cookies (https://www.i-dont-care-about-cookies.eu/abp/)
 cookie_meldung.js^
 eurail_responsive_law_cookie_banner.js^
@@ -454,290 +454,285 @@ eu_cookie_banner.js^
 informacja_cookies.js^
 flipdish-cookie-consent*
 ! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
-||basvformu*.xyz^
-||bd*-ys.km.com^
-||bar*.shinobi.jp^
-||batchlogging*-eu.truecaller.com^
-||banner*.kinogo.by^
-||beacons*.gvt3.com^
-||batchlogging*-noneu.truecaller.com^
-! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
-||ad*.gyaloglo.hu^
-||ad*.thisisgame.com^
-||ad*.wisenut.co.kr^
-||adverticum.*.hu^
-||aj2*.online^
-||ads.*.yahoo.com^
-||ali-bj-pcdn-*.biliapi.net^
-||analytics.*.adjust.com^
-||ad.*.doubleclick.net^
-||aj1*.xyz^
-||analytics.ahrefs.
-||ad-host-backup-*.s3.*.amazonaws.com^
-||ad*.mellesleg.hu^
-||ads-*.v.ssp.yahoo.com^
-||analytics-v*.eip.telegraph.co.uk^
-||adservice.google.*^
-||ad.kisstvshow.*^
-||acr-*-prd.samsungcloud.tv^
-||admob-app-id-*.firebaseio.com^
-||adservice.google.co.*
-||ad-host-backup-*.*.aliyuncs.com^
-||ad.*.360.cn^
-||advert*.ultraweb.hu^
-||aj3*.bid^
-||aj1*.online^
-||aem-collector-*.kgslb.com^
-||analytics-ad-*.kgslb.com^
-||aj2*.bid^
-||adimg*.search.naver.net^
-||ajx*.online^
-||agatha-log-service-*.a.run.app^
-||ad.*.xiaomi.com^
-! 👇This Part Merge from: AdGuard 防跟踪保护过滤器 (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt)
-||at_w_atexxpressdata-c3a3188a23.exxpress.at^
-! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
-||bms*.adjarabet.com^
-||brucelead*.com^
-||c*hit.zerkalo.io^
-||bs*.9669.cn^
-||bigdata.
-||button.blogs.yandex.
-||block.s*block.com^
-||bondzgi*.
-||bi-eventtracker-*.amazonaws.com^
-||c.*.qq.com^
-! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
-||analytics.vgtimes.
-||analytics.dulo.
-||api*.moengage.com^
-||apiproxy-log-nlb-1f304af4d3ac01a4.elb.us-east-*.amazonaws.com^
-! 👇This Part Merge from: AdGuard 防跟踪保护过滤器 (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt)
-||thegreatesthits.
-! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
 ||clientlog*.music.163.com^
-||cdn*.swaxis.com^
-||centent.streamp1ay.
-||ce-global-track-*.amazonaws.com^
-||cl*.k5a.io^
-||cintent.streanplay.
-! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
-||applog*.matrix.easebar.com^
-||booklng.com-*
-||avito.avito.www.avito.
-||app2.*dfs.com^
-||beehiiv-adnetwork-production.s*.amazonaws.com^
-||avito.avito.avito.
-||attr-logs.*.amazonaws.com^
-||as*.prog.hu^
-||beacon-*.helpscout.net^
-||apple-*.le.com^
-||backstory.ebay.
-! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
 ||cnt.yeptube.
 ||clkservice*.youdao.com^
 ||cnt.winporn.
-||cpro.
 ||collector-*.px-client.net^
-||cpng.lol.^
-||cs*.mp3bars.com^
 ||cnt.hd21.
-||counter*.freecounter.ovh^
 ||clog*.yuanfudao.com^
 ||collector.hamsterix.
 ||cnt.proporn.
 ||cnt.vivatube.
 ||cloudservice*.kingsoft-office-service.com^
-||count*.pconline.com.cn^
 ||cnt.nuvid.
+||cl*.k5a.io^
 ||cnt.tubeon.
 ||clk.rtpdn*.com^
 ||collect-elb-*.amazonaws.com^
+||centent.streamp1ay.
 ||collector.xhamster*.
-||counter*-yadro*-ru.unblocked.lol^
-! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
-||collector-*.protechts.net^
-||cnt.iceporn.
-||collector-*.us.tvsquared.com^
-||broredir*s.site^
-||collector-*.px-cloud.net^
-||clickstream-*.homedepot.com^
-||cj1*.online^
-||chaturbate.com*popunder
-||client.rum.*.amazonaws.com^
-||collector-*.perimeterx.net^
-||collector-*.px-cdn.net^
+||cintent.streanplay.
 ! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
+||cpro.
 ||d*.wanzhuang.com^
+||cpng.lol.^
 ||datacollect*.abtasty.com^
+||cs*.mp3bars.com^
+||counter*.freecounter.ovh^
 ||darking*.tk^
 ||datacollector-*.dt.dbankcloud.cn^
 ||datacollector-*.dt.hicloud.com^
-||device-metrics-us*.amazon.com^
-||device-metrics-*.amazon.com^
+||count*.pconline.com.cn^
+||counter*-yadro*-ru.unblocked.lol^
 ! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
 ||dl_dir2.qq.com^
 ||doubleclick*.xyz^
 ||dm*.ppzuowen.com^
-||eclog*-*.cafe24.com^
 ||dl_dir.qq.com^
-||dw-informer-*.newsru.com^
-||duomeng*.*^
-||dwtrack*.*^
+||device-metrics-us*.amazon.com^
 ||domob*.*^
 ||djjca.
 ||dualstack.adbert-web-lbs-*.elb.amazonaws.com^
+||device-metrics-*.amazon.com^
 ||dns.weixin.qq.com*^
 ! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
-||discovery-ios-*.ertelecom.ru^
-||cza*.crazygames.com^
-||data-track*.yingxiong.com^
-||customerevents.us-east-*.internal.dradis.netflix.com^
-||dj1*.online^
-||display-ad-*.kgslb.com^
+||ad*.gyaloglo.hu^
+||ad*.thisisgame.com^
+||adserver*.euroweeklynews.com^
+||ad*.wisenut.co.kr^
+||ads.*.yahoo.com^
+||admob.*^
+||ad.*.doubleclick.net^
+||ad*.bilgin.pro^
+||ad-*.net^
+||ad-host-backup-*.s3.*.amazonaws.com^
+||admaster*.*^
+||ad*.mellesleg.hu^
+||admarvel*.*^
+||ads-*.v.ssp.yahoo.com^
+||ac*.pingguolv.com^
+||ad.kisstvshow.*^
+||acr-*-prd.samsungcloud.tv^
+||ad-*file.myqcloud.com^
+||admob-app-id-*.firebaseio.com^
+||adcounter*.uptolike.ru^
+||admicro*.vcmedia.vn^
+||ad-host-backup-*.*.aliyuncs.com^
+||ad*.ettoday.net^
+||ad*.tmgrup.com.tr^
+||ad.*.360.cn^
+||adserver.*^
+||adsage*.*^
+||adsensor*.*^
+||ads-dmp-collect.*.karrotmarket.com^
+||ads*.zijieapi.com^
+||ads.*.kugou.com^
+||access*.tpns.tencent.com^
+||adimg*.search.naver.net^
+||adm*.autoimg.cn^
+||ads*-normal-hl.zijieapi.com^
+||ad-*.com^
+||access.pangolin-sdk-toutiao-*.com^
+||ad.*.xiaomi.com^
+||ads*-adnow.com^
 ! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
+||eclog*-*.cafe24.com^
 ||events*.cre.ma^
-||f-log*.grammarly.io^
 ||epochtimes^
+||dw-informer-*.newsru.com^
 ||events-api*.outfit7.com^
+||duomeng*.*^
+||dwtrack*.*^
 ||eum*.instana.io^
-||f-log-*.grammarly.io^
+! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
+||adservice.google.co.*
+||adverticum.*.hu^
+||aj2*.online^
+||ali-bj-pcdn-*.biliapi.net^
+||advert*.ultraweb.hu^
+||aj3*.bid^
+||analytics.*.adjust.com^
+||analytics.dulo.
+||aj1*.online^
+||aem-collector-*.kgslb.com^
+||aj1*.xyz^
+||analytics.ahrefs.
+||analytics-ad-*.kgslb.com^
+||aj2*.bid^
+||ajx*.online^
+||agatha-log-service-*.a.run.app^
+||analytics-v*.eip.telegraph.co.uk^
+||adservice.google.*^
 ! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
 ||flurry.agentportal.*.yahoodns.net^
+||f-log*.grammarly.io^
 ||flightzy.*^
 ||flipflapflo.
-||fpb*.51edu.com^
-||fp-*it*.fengkongcloud.com^
+||f-log-*.grammarly.io^
 ||firebaselogging-*.googleapis.com^
 ||flurry.agentportal-*.yahoodns.net^
-||freecontent.*^
-! 👇This Part Merge from: AdGuard 防跟踪保护过滤器 (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt)
-||countly-
-||countly.
+! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
+||applog*.matrix.easebar.com^
+||avito.avito.www.avito.
+||app2.*dfs.com^
+||analytics.vgtimes.
+||avito.avito.avito.
+||attr-logs.*.amazonaws.com^
+||as*.prog.hu^
+||api*.moengage.com^
+||apiproxy-log-nlb-1f304af4d3ac01a4.elb.us-east-*.amazonaws.com^
+||apple-*.le.com^
+||backstory.ebay.
 ! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
-||googleads.
-||grs.dbankcloud.
-||geoloc*.geo20120530.com^
-||goodadvert.
-||gscounters.*.gigya.com^
 ||geoloc*.geostats.ovh^
-||gonews*.net^
+||fpb*.51edu.com^
 ||geoloc*.9cd47096ab1495d8d3b18667f6a52b9c.com^
+||geoloc*.geo20120530.com^
 ||gg*.51cto.com^
-||guangyaoli.
+||fp-*it*.fengkongcloud.com^
 ||geoloc*.geovisite.ovh^
 ||ggg.
-||grjs0*.com^
+||freecontent.*^
 ! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
-||faro.civitai.
-||eflbundles.*.com.tr^
-||ej1*.online^
-||fads*z.com^
-||event.*.karrotmarket.com^
-||e.missav.
-||fads*s.com^
-||etargetnet.*.hu^
-||edgetrksvc.ebay.
-||event.*.shoplive.cloud^
+||booklng.com-*
+||broredir*s.site^
+||beehiiv-adnetwork-production.s*.amazonaws.com^
+||chaturbate.com*popunder
+||beacon-*.helpscout.net^
 ! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
-||hostingcloud.*^
-! 👇This Part Merge from: AdGuard 防跟踪保护过滤器 (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt)
-||pixel*.production-public.tubi.io^
-||mssdk*.capcutapi.com^
-||host*.nti.nl^
-||vitals-prod-*.run.app^
-||t*.zcvh.net^
-||htm*.hepsiburada.com^
+||googleads.
+||gscounters.*.gigya.com^
+||gonews*.net^
+||grs.dbankcloud.
 ||gtmdev.jabra.
-||tracking-v*.a.run.app^
-||trck.*.prod-na.turntable.sonic.advertising.amazon.dev^
-||tracking*.euroads.fi^
-||log*.vietnamplus.vn^
-||tracking.olx.
+||guangyaoli.
+||grjs0*.com^
+||goodadvert.
+! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
+||collector-*.protechts.net^
+||cnt.iceporn.
+||collector-*.us.tvsquared.com^
+||cza*.crazygames.com^
+||collector-*.px-cloud.net^
+||clickstream-*.homedepot.com^
+||data-track*.yingxiong.com^
+||cj1*.online^
+||customerevents.us-east-*.internal.dradis.netflix.com^
+||client.rum.*.amazonaws.com^
+||collector-*.perimeterx.net^
+||collector-*.px-cdn.net^
+! 👇This Part Merge from: AdGuard 防跟踪保护过滤器 (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt)
+||vitals-prod-*.run.app^
+||htm*.hepsiburada.com^
+||events.*.oci.oraclecloud.com^
 ||ja*.apppure.net^
 ||me9ddf.moebelix.
 ||orderana*.spankbang.com^
-||sensorsdata*.read.duokan.com^
 ||logstash-*.radio-canada.ca^
 ||mcs-normal-*.capcutapi.com^
 ||logs.collector.*.cloud.solarwinds.com^
+||tag-v*.kuzen.io^
+||telemetry.*.pvp.net^
+||sgtm.wimdu.
+||countly-
+||telemetry.*.oci.oraclecloud.com^
+||countly.
+||event.*.shoplive.cloud^
+||analytics.chophim.
+||log-v*-boot.capcutapi.com^
+||stats.mapple.*^
+||spa-tracker*.spapi.io^
+||logging.*.oci.oraclecloud.com^
+||faro.civitai.
+||staging-*.ispot.tv^
+||log.api-maps.yandex.
+||telemetry.*.oraclecloud.com^
+||mon*.tiktokv.us^
+||sw.vidmoly.
+||mtag-*.wedevs.com^
+||stlog*-local.kakao.com^
+||touch.yesim.
+||hba*.hepsiburada.com^
+! 👇This Part Merge from: AdGuard 防跟踪保护过滤器 (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt)
+||pixel*.production-public.tubi.io^
+||mssdk*.capcutapi.com^
+||iptracker-lb-*.amazonaws.com^
+||mobileanalytics.*.amazonaws.com^
+||t*.zcvh.net^
+||tracking-v*.a.run.app^
+||pixel*.adswizz.com
+||trck.*.prod-na.turntable.sonic.advertising.amazon.dev^
+||logger-*.dailymotion.com^
+||tracking*.euroads.fi^
+||log*.vietnamplus.vn^
+||tracking.olx.
+||sensorsdata*.read.duokan.com^
+||stw.zone-telechargement.
+||mcs-*.lemon8-app.us^
+||trk*.vidible.tv^
 ||track.zalando.
 ||mcs-*.tiktok.com^
-||host*.carl-ras.dk^
-||tag-v*.kuzen.io^
 ||st-*.dynamicyield.com^
-||host*.ncoi.nl^
+||sgtm.fairmont.
 ||t.delfi.
 ||lively-collect-elb-*.amazonaws.com^
 ||sgtm.fashionunited.
 ||lt*.tritondigital.com^
-||analytics.chophim.
-||hstats*.hepsiburada.com^
-||log-v*-boot.capcutapi.com^
 ||mon-*.lemon8-app.us^
 ||mon-*.lemon8-app.com^
+||metric*.rediff.com^
 ||telemetry*.transcend.io^
-||host*.rvshare.com^
-||host*.polaroid.com^
-||staging-*.ispot.tv^
-||telemetry.*.oraclecloud.com^
-||mon*.tiktokv.us^
 ||pixel-*.rubiconproject.com^
-||mtag-*.wedevs.com^
 ||mcs-*.lemon8-app.com^
+||log*.aliyuncs.com^
 ||ssp*.rtb.beeline.ru^
+||stat*.1internet.tv^
 ||wa.gmx.
 ||pxl-*.ozone.ru^
-||stlog*-local.kakao.com^
-||hba*.hepsiburada.com^
-||iptracker-lb-*.amazonaws.com^
-||mobileanalytics.*.amazonaws.com^
-||pixel*.adswizz.com
-||logger-*.dailymotion.com^
-||events.*.oci.oraclecloud.com^
-||stw.zone-telechargement.
-||mcs-*.lemon8-app.us^
-||trk*.vidible.tv^
-||telemetry.*.pvp.net^
-||sgtm.wimdu.
-||sgtm.fairmont.
-||telemetry.*.oci.oraclecloud.com^
-||stats.mapple.*^
-||metric*.rediff.com^
-||spa-tracker*.spapi.io^
-||logging.*.oci.oraclecloud.com^
-||log.api-maps.yandex.
-||sw.vidmoly.
-||log*.aliyuncs.com^
-||stat*.1internet.tv^
-||host*.rigbyandpeller.com^
 ||servo-report.keepstreams.*^
-||touch.yesim.
+! 👇This Part Merge from: Fanboy's Annoyance List (https://easylist-downloads.adblockplus.org/fanboy-annoyance.txt)
+follow-it-form-subscribe
 ! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
-||i-*.ci360.sas.com^
-||imageadv.
+||host*.nti.nl^
+||hstats*.hepsiburada.com^
 ||img.piaosugo.com*.jpg
-||icq-window.
-||iphone-caviar.ru*entranceId
 ||iad.*.163.com^
-||icqwindow.
-||irs01.
+||host*.rvshare.com^
 ||iflyad.*.openstorage.cn^
+||i-*.ci360.sas.com^
+||host*.polaroid.com^
+||imageadv.
+||host*.carl-ras.dk^
+||icq-window.
+||icqwindow.
+||host*.ncoi.nl^
+||host*.rigbyandpeller.com^
+||hostingcloud.*^
 ||imp-*.jampp.com^
 ! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
-||kit-device-log-
 ||jshosting.*^
+||iphone-caviar.ru*entranceId
 ||js*.abolezi.com^
+||irs01.
 ! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
-||fra-*.braze.eu^
-||gbxreport-*.wf.com^
-||hads*s.com^
-||h3v9p8x2q1r7-agckaeh6g2ehcaes.*.azurewebsites.net^
-||gads*z.com^
-||gads*s.com^
+||discovery-ios-*.ertelecom.ru^
+||eflbundles.*.com.tr^
+||ej1*.online^
+||event.*.karrotmarket.com^
+||e.missav.
+||dj1*.online^
+||display-ad-*.kgslb.com^
+||etargetnet.*.hu^
+||edgetrksvc.ebay.
+! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
+||kit-device-log-
+||ky891.oss-*.aliyuncs.com^
 ! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
 ||liveweb*.msstatic.com^
+||maas-*.phunware.com^
 ||logs*.smithsonian.museum^
+||m7k4.com*.php?
 ||log-*.epicdn.me^
 ||log-api.pangolin-sdk-toutiao-*.com^
 ||logagent-rum-
@@ -751,237 +746,185 @@ flipdish-cookie-consent*
 ||lf*-orange.byteorge.com^
 ||livetracker.*.pangea-cms.com^
 ||log*-normal-lq.toutiaoapi.com^
+||m-vali.cp31.ott.cibntv.net*.mp4
 ||logservice-*.platform.dbankcloud.cn^
 ||liveme-sensors-collect2-*.amazonaws.com^
 ||linkexchange.
 ||log-*.zadn.vn^
 ||log*.byteoversea.com^
-||ky891.oss-*.aliyuncs.com^
 ||lf*-ad-union-sdk.pglstatp-toutiao.com^
+! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
+||fra-*.braze.eu^
+||gbxreport-*.wf.com^
+||fads*z.com^
+||fads*s.com^
+||gads*z.com^
+||gads*s.com^
 ! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
-||maas-*.phunware.com^
-||m-vali.cp31.ott.cibntv.net*.mp4
-||m7k4.com*.php?
 ||mediacontext.
+||minero-proxy-*now.sh
 ||mcs-va-*.tiktokv.com^
+||mf*.advantage.as^
 ||mapi-log.qoo*.jp^
 ||matomo.*.vn^
+||mgsdk-sign^
+||metrics*.fitanalytics.com^
+||minitds-*.info^
 ||mautic.*.vn^
 ||medialand.
 ! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
 ||hhba0*kdh.com^
+||hads*s.com^
+||h3v9p8x2q1r7-agckaeh6g2ehcaes.*.azurewebsites.net^
 ||hw-sh-pcdn-*.biliapi.net^
-! 👇This Part Merge from: Fanboy's Annoyance List (https://easylist-downloads.adblockplus.org/fanboy-annoyance.txt)
-follow-it-form-subscribe
+! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
+||mon*-platform-*.tiktokv.com^
+||nadvideo*.baidu.com^
+||mon-*.tiktokv.com^
+||mon*-*.tiktokv.us^
+! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
+||new_webmail365-ajuea2ri.4everland.app^
+||nsp-logservice
+! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
+||kbox-analytics-prod.s*.amazonaws.com^
+! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
+||pangolin-sdk-toutiao*.com^
+||pangolin-sdk^
+||openx*.*^
+||p*-ad.byteimg.com^
+||parkdomainreal*.site^
+||pangolin-sdk-toutiao*
+||p*-local-ads.byteimg.com.queniuso.com^
+||pagead.
+||p*-webcast-sign.douyinpic.com^
+||oiwjcsh*.top^
+||p*-local-ads.byteimg.com^
+||p*-be-pack-sign.pglstatp-toutiao.com^
+||p*-ad-aweme.byteimg.com^
+||pagead2.
+||p*-lm.adukwai.com^
+||p*-lm.adkwai.com^
+||orbit*.lun.ua^
+||partner.superbahisaffiliates*.com^
+! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
+||pop-parad.
+||popupclick.
+||pglstatp-toutiao.com^ ​‌​‍‍‍‍‌‍‌​​​‌‍||p3-sign.douyinpic.com^
+||piwik.*.vn^
+||piwik.*.com.vn^
+||popuptraf.
+||player.letvcdn.com*.swf|
+||popunder.
+||poshalim.
+||pop-under.
+||pc.min.js*
+||partnerad*.*^
+||popup.*.js*
+||poptraf.
+||pingfore*.*^
+! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
+||pussl*.com^
+||putrr*.com^
+||q*-publick.club^
+||quangcao-*.epicdn.me^
 ! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
 ||log*.boomplaymusic.com^
+||logs-*.rebxgame.com^
+||logreport-global-dual.cool*cloud.com^
 ||log*-normal-useast1a.lemon8-app.com^
 ||log*-normal-*.tiktokv.us^
 ||log-*.isnssdk.com^
 ||log-va*.capcutapi.com^
-||kbox-analytics-prod.s*.amazonaws.com^
+||mads*z.com^
 ||log*-*.tiktokv.com^
 ||log*-normal-*.tiktokv.com
-! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
-||logs-*.rebxgame.com^
-||logreport-global-dual.cool*cloud.com^
-||mcs.*.tiktokv.com^
-||mcs.*.tiktok.com^
-||mads*z.com^
+! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
+||rotaban.
+||rusrestbest.
+||rconfig-*.file.myqcloud.com^
+||s*a.pstatp.com^
+||report*.appmetrica.webvisor.com^
+||rotabanner.
+||rotator.
+||rtlog*.tiktokv.com^
+||s*-fe-scm.pglstatp-toutiao.com^
+||s*.adduplex.com^
+||report.*.qq.com^
+||rs*.qq.com^
+||real*traf.ru^
+||rb*.design.ru^
 ! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
 ||mon*-misc.fqnovel.com^
 ||mon*-*.tiktokv.com^
 ||mistat.*.xiaomi.com^
 ||mon-va*.capcutapi.com^
+||mcs.*.tiktokv.com^
 ||mon-v*-boot.capcutapi.com^
-||n*adserv.xyz^
-||n*adserv.com^
+||mcs.*.tiktok.com^
 ||mgbsdk*.matrix.easebar.com^
 ||mon*-misc-lf.fqnovel.com^
-! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
-||pangolin-sdk-toutiao*.com^
-||p2pup*.gamedl.qq.com^
-||pc.min.js*
-||p*-ad-aweme.byteimg.com^
-||pangolin*
-||pangolin*.sgsnssdk.com^
-||parkdomainreal*.site^
-||p*-ad.bytecdn.cn
-||orbit*.lun.ua^
-||p*-webcast-sign.douyinpic.com^
-||partner.superbahisaffiliates*.com^
-! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
-||promo-*.vercel.app^
-||putrr*.com^
-||ping*.qq.com^
-||prod.*.publishers.advertising.a2z.com^
-||player-feedback*.glomex.*^
-||piwik.*.vn^
-||q*-publick.club^
-||popup.*.js*
-||prod.*.analytics.console.aws.a2z.com^
-||ping*.bidease.com^
-||player.letvcdn.com*.swf|
-! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
-||qn-*pcdn.cdn.huya.com^
-||qn-*pcdn.cdn.msstatic.com^
-||s*a.pstatp.com^
-||report*.appmetrica.webvisor.com^
-||report.*.gbqofs.io^
-||quangcao-*.epicdn.me^
-||rehs.*.hu^
-||rtlog*.tiktokv.com^
-||s*-fe-scm.pglstatp-toutiao.com^
-||s*.adduplex.com^
-||report.*.qq.com^
-||real*traf.ru^
-||rtlog*.tiktokv.us^
-||rb*.design.ru^
 ! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
-||mon*-platform-*.tiktokv.com^
-||minero-proxy-*now.sh
-||mf*.advantage.as^
-||mgsdk-sign^
-||mon-*.tiktokv.com^
-||metrics*.fitanalytics.com^
-||minitds-*.info^
-||mon*-*.tiktokv.us^
-! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
 ||sf*-fe-tos.pglstatp-toutiao.com^
-||sdk-*.moengage.com^
+||showad*
 ||seller-log-collector.shopee.
-||sax.sina.
+||sf*-ttcdn-tos.pstatp.com^
 ||sell*.etlong.com^
 ||sf*-be-pack.pglstatp-toutiao.com^
 ||sense-*.tapdb.net^
-||sdk.fra-*.braze.eu^
-||saxs.sina.
-! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
-||new_webmail365-ajuea2ri.4everland.app^
-||nadvideo*.baidu.com^
-||nsp-logservice
-! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
-||oiwjcsh*.top^
-||p*-local-ads.byteimg.com^
-||p*-be-pack-sign.pglstatp-toutiao.com^
-||openx*.*^
-||pagead2.
-||p*-ad.byteimg.com^
-||p*-lm.adukwai.com^
-||p*-local-ads.byteimg.com.queniuso.com^
-||p*-lm.adkwai.com^
-||pagead.
-! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
-||snowplow-collector-*.amazonaws.com^
-||srmdata-*.com^
-||showad*
-||sonar*.xy.fbcdn.net^
-||sher.*.hu^
-! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
-||pop-parad.
-||pangolin-sdk^
-||popupclick.
-||pglstatp-toutiao.com^ ​‌​‍‍‍‍‌‍‌​​​‌‍||p3-sign.douyinpic.com^
-||pangolin-sdk-toutiao*
-||piwik.*.com.vn^
-||popuptraf.
-||popunder.
-||poshalim.
-||pop-under.
-||partnerad*.*^
-||poptraf.
-||pingfore*.*^
-! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
-||t*.playdigo.live^
-||tag-based.s3.*.amazonaws.com^
-||stats.*.rongnav.com^
-||tblog-*.kgslb.com^
-||stats.*.ronghub.com^
-||stun.*.kugou.com^
-||subnewss*.net^
-||st-n.ads*-adnow.com^
-||suite*.linximpulse.net^
-! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
-||pussl*.com^
-||rconfig-*.file.myqcloud.com^
-! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
-||rotaban.
-||rotator.
-||rusrestbest.
-||rs*.qq.com^
-||rotabanner.
 ||sda*.xyz^
 ! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
-||tracking.cds.dmm.
-||tnc*.tiktokv.us^
-||tracking.*.miui.com^
-||tnc-va*.capcutapi.com^
-||trace-*.hungrypanda.co^
-||teleriumads-*.netdna-ssl.com^
-||trace-*.free-reels.com^
-||tnc*.tiktokv.com^
-||tnc16-*.hypic.com^
-||track-*.hungrypanda.co^
-||toujing*.top^
-||tracking-*.trnox.com^
-||track.*.roku.com^
+||p2pup*.gamedl.qq.com^
+||pangolin*
+||n*adserv.xyz^
+||pangolin*.sgsnssdk.com^
+||n*adserv.com^
+||p*-ad.bytecdn.cn
 ! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
+||snowplow-collector-*.amazonaws.com^
 ||socdm*.*^
-||sf*-ttcdn-tos.pstatp.com^
 ||smartads.
-! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
-||ulog*.kwai-pro.com^
-||v.tzbox*.xyz^
-||v*-be-pack.pglstatp-toutiao.com^
-||v.newsportal*.ru^
-||u*.takru.com^
-||vali-g1.cp31.ott.cibntv.net*.mp4
-||ulog.*.ksapisrv.com^
-||ulog*.*^
-||ulog*.kwaipros.com^
-||ulog*.gifshow.com^
-||v*.denakop.com^
-||vst.videolink.
-||umami-*.sufrah.net^
-||use-trk*.bluevoox.com^
-||ulog.*.kwai-pro.com^
-||ulog-*.ksapisrv.com^
-||ubacollect-*.cloud.dbankcloud.cn^
-||vns86.oss-*.aliyuncs.com^
-||tw*.netcore.co.in^
-||v*.sitecounter.site^
+||spryptvqguhpwt^
 ! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
 ||supersonicads*.*^
+||tag-based.s3.*.amazonaws.com^
 ||talpa-analytics.
 ||sunnimiq*.cf^
+||subnewss*.net^
 ||teasernet.
-||spryptvqguhpwt^
+||teleriumads-*.netdna-ssl.com^
+||suite*.linximpulse.net^
 ! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
-||www.fuze-hill*.xyz^
-||wslog-global-dual.cool*cloud.com^
-||xdyn0*jy.com^
-||w*statistics.info^
-||www.fuze-sea*.xyz^
-||w*.*skwai.com^
-||weblogger-wss.cool*cloud.com^
+||qn-*pcdn.cdn.huya.com^
+||promo-*.vercel.app^
+||qn-*pcdn.cdn.msstatic.com^
+||ping*.qq.com^
+||prod.*.publishers.advertising.a2z.com^
+||player-feedback*.glomex.*^
+||prod.*.analytics.console.aws.a2z.com^
+||ping*.bidease.com^
 ! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
+||tracking.*.miui.com^
+||toujing*.top^
 ||tnc3-bjlgy.snssdk.^
+||tracking-*.trnox.com^
 ||tnc*-bjlgy.zijieapi.com^
+||track.*.roku.com^
 ! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
-||xlog*-*.tiktokv.com^
-||xxsmtz*.com^
-||yandex.avito.www.
-||yandex.avito.sber*
-||xy-*pcdn.msstatic.com^
-||xscp0*xq.com^
-||zijie*
-||yandex.pay.avito.
+||sdk-*.moengage.com^
+||report.*.gbqofs.io^
+||rtlog*.tiktokv.us^
+||sax.sina.
+||sdk.fra-*.braze.eu^
+||saxs.sina.
+||rehs.*.hu^
 ! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
 ||umengacs.
 ||under-click.
 ||upweb-app-log-
 ||upos-*-static.bilivideo.com^
 ||trtc-sdk-log-
+||u*.takru.com^
+||ulog*.*^
 ||unityads.
 ||useronline-*.image.myqcloud.com^
 ||usage*.*^
@@ -990,28 +933,85 @@ follow-it-form-subscribe
 ||uploads*.gifshow.com^
 ||umtrack*.com^
 ||underclick.
+||ubacollect-*.cloud.dbankcloud.cn^
+||tw*.netcore.co.in^
 ! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
 ||videoclik.
 ||voluumtrk*.com^
-||waframedia*.*^
 ||v*-novelapp.fqnovelvod.com^
-||wallpaper-*.file.myqcloud.com^
 ||videoclick.
+||v.tzbox*.xyz^
+||vmm-satellite*.com^
+||v*-be-pack.pglstatp-toutiao.com^
+||v.newsportal*.ru^
+||vali-g1.cp31.ott.cibntv.net*.mp4
+||vegaoo*.*^
+||vns86.oss-*.aliyuncs.com^
+||v*.sitecounter.site^
+! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
+||sonar*.xy.fbcdn.net^
+||sher.*.hu^
+! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
+||waframedia*.*^
+||wallpaper-*.file.myqcloud.com^
 ||wafmedia*.*^
 ||webcast*-open-hl.douyin.com^
-||vmm-satellite*.com^
-||vegaoo*.*^
+||w*statistics.info^
+||w*.*skwai.com^
 ||web-visor.
 ! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
+||xlog*-*.tiktokv.com^
+||yazhouyu.
+||www.fuze-hill*.xyz^
+||www.fuze-sea*.xyz^
 ||wxtracelogprd-
 ! 👇This Part Merge from: YYY Custom Rules (https://raw.githubusercontent.com/MoonWWY/YYYCustomRules/main/YYYCustomRules.txt)
-||yazhouyu.
 ||zgarniij_vouchher.skroc.pl^
+! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
+||stats.*.rongnav.com^
+||srmdata-*.com^
+||stats.*.ronghub.com^
+||stun.*.kugou.com^
+||st-n.ads*-adnow.com^
+! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
+||t*.playdigo.live^
+||tracking.cds.dmm.
+||tnc*.tiktokv.us^
+||trace-*.free-reels.com^
+||tnc*.tiktokv.com^
+||tnc-va*.capcutapi.com^
+||tnc16-*.hypic.com^
+||trace-*.hungrypanda.co^
+||track-*.hungrypanda.co^
+||tblog-*.kgslb.com^
+! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
+||vst.videolink.
+||umami-*.sufrah.net^
+||ulog*.kwai-pro.com^
+||use-trk*.bluevoox.com^
+||ulog.*.ksapisrv.com^
+||ulog.*.kwai-pro.com^
+||ulog-*.ksapisrv.com^
+||ulog*.kwaipros.com^
+||ulog*.gifshow.com^
+||v*.denakop.com^
+||weblogger-wss.cool*cloud.com^
+! 👇This Part Merge from: sccheng460 me (https://raw.githubusercontent.com/sccheng460/me/master/rules.txt)
+||xxsmtz*.com^
+||yandex.avito.www.
+||wslog-global-dual.cool*cloud.com^
+||yandex.avito.sber*
+||xdyn0*jy.com^
+||xy-*pcdn.msstatic.com^
+||xscp0*xq.com^
+||zijie*
+||yandex.pay.avito.
 ! 👇This Part Merge from: AdGuard 防跟踪保护过滤器 (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt)
 ||hitcrypt.
+||pxl-us.
+directtrack.*.js
+! 👇This Part Merge from: AdGuard 防跟踪保护过滤器 (https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_3_Spyware/filter.txt)
 d4?appid*type*
 ||snowplow-collector.
 ||invenio_tracking_*.sgnapps.com^
-||pxl-us.
 ||piano_log.kingsoft.jp^
-directtrack.*.js
